@@ -1,5 +1,8 @@
 # Mote
 
+> [!IMPORTANT]
+> Mote moved into [Etui](https://github.com/samzong/Etui). This repository is archived and receives no further updates. Use Etui for inline text rewriting.
+
 Mote is a background macOS app for rewriting selected text anywhere.
 
 ## Layout
